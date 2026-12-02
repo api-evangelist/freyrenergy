@@ -1,4 +1,4 @@
-# Freyr Energy
+# Freyrenergy
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,13 +64,13 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Freyr Energy is an Indian solar energy solutions provider offering rooftop solar installations for residential, commercial and industrial customers. The company designs, supplies and installs solar panels, provides financing options, and offers maintenance services to help reduce electricity costs and promote renewable energy adoption across India.
+Freyrenergy (Freyr Energy Services Pvt Ltd) is an Indian rooftop solar and EPC company founded in 2014, offering solar panel installation, financing, and maintenance services for residential, commercial, and industrial customers across India. The company operates nationwide with multiple offices, provides a mobile app for solar adoption, and is empanelled with the Ministry of New and Renewable Energy (MNRE). It emphasizes sustainable energy solutions, government subsidies, and end‑to‑end project execution.
 
 **Areas:** Rooftop Solar · Solar Installation · Renewable Energy · EPC · Solar Financing
 
-## Freyr Energy on APIs.io
+## Freyrenergy on APIs.io
 
-Everything profiled for Freyr Energy is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/freyrenergy/](https://apis.io/providers/freyrenergy/)** — or go straight to one of the APIs or properties below.
+Everything profiled for Freyrenergy is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/freyrenergy/](https://apis.io/providers/freyrenergy/)** — or go straight to one of the APIs or properties below.
 
 ### Published properties
 
@@ -80,7 +80,7 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Freyr Energy Domain Security](https://apis.io/security/freyrenergy/freyrenergy-domain-security/)
+- [Freyrenergy Domain Security](https://apis.io/security/freyrenergy/freyrenergy-domain-security/)
 
 ## Where to find this API
 
@@ -142,7 +142,7 @@ The rubric is published at [github.com/api-evangelist/kin-score](https://github.
 
 API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
 
-The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Freyr Energy: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Freyrenergy: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
 
 ## Open an issue
 
